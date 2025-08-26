@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>API Request</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    </head>
+    <body></body>
+    <script>
+        const requesturl = "https://api.github.com/users/hiteshchoudhary";
+        const xhr = new XMLHttpRequest();
+        xhr.open("GET", requesturl);
+        xhr.onreadystatechange = () => {
+            console.log(xhr.readyState);
+            if (xhr.readyState === 4) {
+                const data = JSON.parse(xhr.responseText);  //case sensitive
+                console.log(data);
+                
+                console.log(typeof data);
+                console.log(data.followers);
+            }
+        };
+        xhr.send();
+    </script>
+</html>
+<!-- 
+        // Define the API endpoint URL
+        const requesturl = "https://api.github.com/users/hiteshchoudhary";
+
+        // Create a new XMLHttpRequest object
+        const xhr = new XMLHttpRequest();
+
+        // Configure the request: method = GET, URL = requesturl
+        xhr.open("GET", requesturl);
+
+        // Set up a function to handle state changes of the request
+        xhr.onreadystatechange = () => {
+            // Log the current readyState (for debugging)
+            console.log(xhr.readyState);
+
+            // Check if the request is complete (readyState 4)
+            if (xhr.readyState === 4) {
+            // Parse the JSON response text into a JavaScript object
+            const data = JSON.parse(xhr.responseText);  // case sensitive
+
+            // Log the entire data object
+            console.log(data);
+
+            // Log the type of the data variable (should be 'object')
+            console.log(typeof data);
+
+            // Log the number of followers from the data
+            console.log(data.followers);
+            }
+        };
+
+        // Send the HTTP request
+        xhr.send();
+    </script>
+</html> -->

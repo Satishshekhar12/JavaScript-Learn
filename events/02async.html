@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Async Events Example</title>
+</head>
+<body>
+    <h1>Async Events Example</h1>
+    <p>Click the button to see the async event in action.</p>
+    <button id="start">Start</button>
+    <button id="stop">Stop</button>
+    
+</body>
+<script>
+    // setTimeout( ()=>{console.log(`hitesh`)}  , 2000)
+
+    const sayDate = (mesg) => {
+        const now = new Date();
+        document.querySelector('p').innerHTML = `${mesg} ${now.toLocaleString()}`;
+    };
+
+    let intervalid;
+    document.querySelector('#start').addEventListener('click' ,() =>{
+            intervalid = setInterval(sayDate, 1000 , "current Time -");
+
+    })
+
+    document.querySelector('#stop').addEventListener('click' ,() =>{
+        clearInterval(intervalid)
+    })
+
+    
+</script>
+</html>

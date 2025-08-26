@@ -1,0 +1,49 @@
+html {
+    margin: 0;
+}
+
+span {
+    display: block;
+}
+
+.canvas {
+    margin: 100px auto 100px;
+    width: 100%;
+    text-align: center;
+}
+
+body {
+    background-color: #462424;
+}
+.button {
+    background-color: #4CAF50;
+    border: solid 2px #1c211c;
+    color: rgb(255, 250, 250);
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+#grey {
+    background-color: #555555;
+    color: white;
+}
+
+#red {
+    background-color: #f44336;
+    color: white;
+}
+
+#blue {
+    background-color: #008CBA;
+    color: white;
+}
+
+#green {
+    background-color: #4CAF50;
+    color: white;
+}

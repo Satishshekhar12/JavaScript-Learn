@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Learn JavaScript DOM</title>
+    <style>
+        .header {
+            background-color: #f0f0f0;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1 id="title" class="heading">Learn JavaScript DOM</h1>
+        <p>lorem ipsumm</p>
+    </div>
+    <div>
+       <ul>
+            <li class="list-item"><code>document.getElementById()</code></li>
+            <li class="list-item"><code>document.getElementsByClassName()</code></li>
+            <li class="list-item"><code>document.getElementsByTagName()</code></li>
+            <li class="list-item"><code>document.querySelector()</code></li>
+            <li class="list-item"><code>document.querySelectorAll()</code></li>
+        </ul> 
+    </div>
+</body>
+</html>
+
+
+<!-- //const title = document.getElementById('title');
+//diffrence between title.innertext and title.innercontent
+//title.innerText = 'Hello World';
+//title.innerHTML = '<h1>Hello World</h1>'; -->
+<!-- //ttile.innercontent =  -->
+
+document.querySelector('.header');
+document.querySelector('#title');
+document.querySelector('h1');
+document.querySelector('input[type="text"]')
+
+<!-- //const templist= document.getElementsByClassName('list-item');
+//const myconvertedArray = Array.from(templist)
+//myconvertedArray.forEach((item) => {
+//    li.style.color='orange'
+//)} -->
+
+
+<!-- 
+
+document.querySelectorAll('h1')
+NodeList [ h1#firstHeading.firstHeading.mw-first-heading
+ ]
+
+const temp= document.querySelectorAll('h2')
+undefined
+temp[0]
+<h2 class="vector-pinnable-header-label">
+
+const arr =Array.from(temp)
+undefined 
+
+temp.forEach(function(i){
+  i.style.color='pink', i.style.backgroundColor='green'
+}) 
+  
+arr.forEach(function(i){
+  i.style.color='pink', i.style.backgroundColor='green'
+}) -->

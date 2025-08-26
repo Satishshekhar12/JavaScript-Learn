@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Learn JavaScript DOM</title>
+        <style>
+            .header {
+                background-color: #f0f0f0;
+                padding: 20px;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div class ="parent">
+            <div class ='day'>monday</div>
+            <div class ='day'>tuesday</div>
+            <div class ='day'>wednesday</div>
+            <div class ='day'>thursday</div>
+        </div>
+    </body>
+    <script>
+        const parent = document.querySelector('.parent');
+        const child = document.querySelector('.day');
+        console.log(parent);
+        console.log(parent.children);
+        console.log(parent.children[1].innerHTML);
+
+    </script>
+</html>
+
+
+        <!-- // parent.removeChild(child);
+        // parent.appendChild(child);
+        // parent.insertBefore(child, parent.firstChild);
+        // parent.replaceChild(child, parent.lastChild);
+
+        // console.log(parent.childNodes);
+        // console.log(parent.children);
+        // console.log(parent.firstChild);
+        // console.log(parent.lastChild);
+        // console.log(parent.firstElementChild);
+        // console.log(parent.lastElementChild); -->
+        <!-- const childdd = document.querySelector('.day') -->  
+         //console.log(childdd);
+        <!-- console.log(childdd.parentNode); -->
+        <!-- console.log(childdd.parentElement); -->   
+        <!-- console.log(childdd.previousSibling); -->
+        <!-- console.log(childdd.parentElement.parentElement); -->

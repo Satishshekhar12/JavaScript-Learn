@@ -1,0 +1,49 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: antiquewhite;
+}
+
+#height , #weight {
+  width: 150px;
+  height: 30px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+}
+
+#results {
+  font-size: 35px;
+  margin-left: 90px;
+  margin-top: 20px;
+  color: rgb(241, 241, 241);
+}
+h1 {
+    color: #333;
+  font-size: 18px;
+  padding-top: 50px;
+}
+
+p {
+  font-size: 20px;
+  font-weight: 600;
+  color: #666;
+}
+
+/* //stylishbutton */
+
+button {
+  background-color: #4CAF50; /* Green */
+  border: none;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 12px;
+}

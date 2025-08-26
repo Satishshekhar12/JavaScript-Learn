@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>title</title>
+</head>
+<body style="background-color: burlywood;">
+    <ul class="language">
+        <li class="list-item">JavaScript</li>
+        <li class="list-item">Python</li>
+    </ul>
+</body>
+
+<script>
+     addlanguage = (langname) => {
+        const li = document.createElement('Li');
+        li.className = 'list-item';
+        li.innerHTML = `${langname}`;
+        document.querySelector('.language').appendChild(li)
+    }
+    addlanguage('ruby')
+    addlanguage("go")
+
+    //more efficient method DSa use this
+     addlanguageappend = (langname) => {
+        const li = document.createElement('li');
+        li.className = 'list-item';
+        li.appendChild(document.createTextNode(langname));   //use this instead innerhtml
+        document.querySelector('.language').appendChild(li)
+
+    }
+    addlanguageappend('sanu')
+
+    //editt
+    //Nth-child 
+    const secondchild =document.querySelector('li:nth-child(2)');
+    //secondchild.innerHTML = 'python3'  //instead do this given below
+    const newli = document.createElement('li')
+    newli.classname = 'list-item'
+    newli.textContent = 'pyyyyyy' //created list now replace
+    secondchild.replaceWith(newli)
+
+
+    //edit change outerhtml
+    const first_child = document.querySelector('li:first-child')
+    first_child.outerHTML = '<li class="list-item">javajava</li>'
+
+    //remove lastchild
+    const lastchild = document.querySelector('li:last-child')
+    lastchild.remove()
+</script>
+</html>
+
+<!--  comment by copilot -
+    This script demonstrates dynamic manipulation of a list in the DOM using JavaScript.
+
+    Functions:
+    - addlanguage(langname): 
+        Adds a new <li> element with the given language name to the list using innerHTML.
+        Example usage: addlanguage('ruby')
+
+    - addlanguageappend(langname): 
+        Adds a new <li> element with the given language name to the list using createTextNode for better performance and security.
+        Example usage: addlanguageappend('sanu')
+
+    List Manipulation:
+    - Replaces the second <li> element with a new one containing the text 'pyyyyyy'.
+    - Changes the first <li> element's content to 'javajava' using outerHTML.
+    - Removes the last <li> element from the list.
+
+    Notes:
+    - Prefer using createTextNode over innerHTML for adding plain text to avoid potential security issues.
+    - Always ensure correct property names (e.g., 'className' instead of 'classname').
+    - Use querySelector with pseudo-classes (e.g., :nth-child, :first-child, :last-child) to target specific list items.
+-->

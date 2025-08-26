@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>htnml Events </title>
+</head>
+<body style="background-color: #414141; color: aliceblue;">
+    <h2>Amazing image</h2>
+    <div >
+        <ul id="images">
+            <li><img width="200px" id="photoshop" src="https://images.pexels.com/photos/3561339/pexels-photo-3561339.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load" alt="photoshop"></li>
+            <li><img width="200px" id="japan" src="https://images.pexels.com/photos/3532553/pexels-photo-3532553.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load" alt=""></li>
+            <li><img width="200px" id="river" src="https://images.pexels.com/photos/3532551/pexels-photo-3532551.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load" alt=""></li>
+            <li><img width="200px" id="owl" src="https://images.pexels.com/photos/3532552/pexels-photo-3532552.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load" alt="" ></li>
+            <li><img width="200px" id="prayer" src="https://images.pexels.com/photos/2522671/pexels-photo-2522671.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load" alt=""></li>
+            <li><a style="color: aliceblue;" href="https://google.com" id="google">Google</a></li>
+        </ul>
+   </div>
+</body>
+<script>
+    // document.getElementById('owl').onclick = function(){
+    //     alert("owl clicked")
+    // }
+
+     // attachEvent()
+    // jQuery - on
+
+    // type, timestamp, defaultPrevented
+    // target, toElement, srcElement, currentTarget,
+    // clientX, clientY, screenX, screenY
+    // altkey, ctrlkey, shiftkey, keyCode
+
+    // document.getElementById('images').addEventListener('click', function(e){
+    //     console.log("clicked inside the ul");
+    // }, false)   
+    // false -> event bubbling (default): event propagates from the target element up to the root
+
+    // document.getElementById('owl').addEventListener('click', function(e){
+    //     console.log("owl clicked");
+    //     e.stopPropagation()
+    // }, false)
+    
+    // If both listeners use false (bubbling), clicking any image except owl logs "clicked inside the ul".
+    // Clicking the owl image logs "owl clicked" first, then "clicked inside the ul" (from inner to outer).
+
+    // If the image listener uses true (capturing), clicking owl logs "clicked inside the ul" first, then "owl clicked".
+
+
+    // document.getElementById('google').addEventListener('click',function(e){
+    //     e.preventDefault();
+    //     e.stopPropagation()
+    //     console.log("google clicked");
+    // }, false)
+
+    //e.stopPropagation() -> stops the event from bubbling up to parent elements.
+    // e.preventDefault() -> prevents the default action of the event (e.g., following a link).
+    // e.defaultPrevented() -> checks if preventDefault() was called on the event.
+    // e.target -> the element that triggered the event.
+    // e.currentTarget -> the element to which the event handler is attached.
+    // e.clientX, e.clientY -> mouse coordinates relative to the viewport.
+    // e.screenX, e.screenY -> mouse coordinates relative to the screen.
+    // e.altKey, e.ctrlKey, e.shiftKey -> checks if the respective keys were pressed during the event.
+    // e.keyCode -> the key code of the pressed key (for keyboard events).
+    // e.which -> the key code of the pressed key (for keyboard events).
+
+    //removeIt.parentNode.removeChild(removeIt)
+
+    const img = document.querySelector('#images')
+    img.addEventListener('click',function(it){
+        console.log(it.target.parentNode);
+        let removeitt = it.target.parentNode
+        // removeitt.remove() //alternate below
+        removeitt.parentNode.removeChild(removeitt)
+        //removeitt.parentNode. give ul
+        //removeitt.parentNode.removeChild     li
+
+        
+    })
+
+
+</script>
+</html>
